@@ -1,0 +1,137 @@
+[
+  {
+    "id": "J1",
+    "title": "Senior Data Engineer (Payments)",
+    "description": "We are hiring a Senior Data Engineer to build PySpark pipelines on Databricks and Azure Data Factory for a bank's payments data platform. You will design ingestion from card and transaction feeds, model data in Delta Lake, and own data quality, monitoring and cost. Strong Python and SQL, with experience of regulated financial data.",
+    "filters": {
+      "location": [
+        "London"
+      ],
+      "seniority": [
+        "Senior",
+        "Lead"
+      ],
+      "sector": [
+        "Finance"
+      ]
+    },
+    "relevant_ids": [
+      "P-J1-R1",
+      "P-J1-R2",
+      "P-J1-R3"
+    ],
+    "decoy_ids": [
+      "P-J1-D1",
+      "P-J1-D2",
+      "P-J1-D3"
+    ]
+  },
+  {
+    "id": "J2",
+    "title": "Business Intelligence Developer (Retail)",
+    "description": "Business Intelligence Developer to build Power BI dashboards and DAX measures on a star-schema model for retail trading and finance teams. Work with stakeholders to define KPIs, optimise report performance and manage refresh schedules. SQL and data modelling are essential.",
+    "filters": {
+      "location": [
+        "Manchester"
+      ],
+      "seniority": [
+        "Mid",
+        "Senior"
+      ],
+      "sector": [
+        "Retail"
+      ]
+    },
+    "relevant_ids": [
+      "P-J2-R1",
+      "P-J2-R2",
+      "P-J2-R3"
+    ],
+    "decoy_ids": [
+      "P-J2-D1",
+      "P-J2-D2",
+      "P-J2-D3"
+    ]
+  },
+  {
+    "id": "J3",
+    "title": "Senior Machine Learning Engineer (Search)",
+    "description": "Senior Machine Learning Engineer to productionise NLP models for document search and ranking. You will build training and evaluation pipelines in Python and PyTorch, deploy models as services on Kubernetes, and monitor drift and latency. Experience with embeddings and retrieval is a plus.",
+    "filters": {
+      "location": [
+        "Edinburgh"
+      ],
+      "seniority": [
+        "Senior",
+        "Lead"
+      ],
+      "sector": [
+        "Technology"
+      ]
+    },
+    "relevant_ids": [
+      "P-J3-R1",
+      "P-J3-R2",
+      "P-J3-R3"
+    ],
+    "decoy_ids": [
+      "P-J3-D1",
+      "P-J3-D2",
+      "P-J3-D3"
+    ]
+  },
+  {
+    "id": "J4",
+    "title": "Cloud Platform Engineer",
+    "description": "Cloud Platform Engineer to run Kubernetes clusters on Azure, write Terraform modules, and build CI/CD pipelines in Azure DevOps. You will improve reliability with monitoring and on-call, and support developers with self-service deployment.",
+    "filters": {
+      "location": [
+        "Bristol"
+      ],
+      "seniority": [
+        "Mid",
+        "Senior"
+      ],
+      "sector": [
+        "Technology"
+      ]
+    },
+    "relevant_ids": [
+      "P-J4-R1",
+      "P-J4-R2",
+      "P-J4-R3"
+    ],
+    "decoy_ids": [
+      "P-J4-D1",
+      "P-J4-D2",
+      "P-J4-D3"
+    ]
+  },
+  {
+    "id": "J5",
+    "title": "Financial Accountant",
+    "description": "Financial Accountant for month-end close, balance sheet reconciliations and statutory reporting under IFRS. Prepare journals, accruals and management accounts, support the annual audit and improve close processes. ACA, ACCA or CIMA qualified or part-qualified.",
+    "filters": {
+      "location": [
+        "Leeds"
+      ],
+      "seniority": [
+        "Mid",
+        "Senior"
+      ],
+      "sector": [
+        "Finance"
+      ]
+    },
+    "relevant_ids": [
+      "P-J5-R1",
+      "P-J5-R2",
+      "P-J5-R3"
+    ],
+    "decoy_ids": [
+      "P-J5-D1",
+      "P-J5-D2",
+      "P-J5-D3"
+    ]
+  }
+]

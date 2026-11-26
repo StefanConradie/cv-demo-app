@@ -1,0 +1,4 @@
+elasticsearch>=8.16,<10
+streamlit>=1.40
+python-dotenv>=1.0
+pytest>=8.0
